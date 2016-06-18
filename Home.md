@@ -1,6 +1,7 @@
 #TOC
 
 Users
+
 | Page | Description |
 | ------------- |-------------|
 |[Adaptive](https://github.com/wallerlab/yoink/wiki/adaptive) | A short description on how adaptive QM/MM work. |
@@ -8,6 +9,7 @@ Users
 |[Features](https://github.com/wallerlab/yoink/wiki/features) | The various features inside yoink, and their citations  |
 
 Developers
+
 | Page | Description |
 | ------------- |-------------|
 |[Structure](https://github.com/wallerlab/yoink/wiki/structure) | An overview of the modules and sequence diagrams |
