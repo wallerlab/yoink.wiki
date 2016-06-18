@@ -4,9 +4,9 @@
 
 | Page | Description |
 | ------------- |-------------|
-|[Adaptive](https://github.com/wallerlab/yoink/wiki/adaptive) | A short description on how adaptive QM/MM work |
-|[Options](https://github.com/wallerlab/yoink/wiki/options) | An explanation of each of the options available in yoink |
+|[Adaptive](https://github.com/wallerlab/yoink/wiki/adaptive) | A short description on how adaptive QM/MM works |
 |[Features](https://github.com/wallerlab/yoink/wiki/features) | The various features inside yoink and their citations  |
+|[Options](https://github.com/wallerlab/yoink/wiki/options) | An explanation on each of the options available in yoink |
 |[Tutorial](https://github.com/wallerlab/yoink/wiki/features) | A very short getting started guide on using yoink |
 |[Examples](https://github.com/wallerlab/yoink/wiki/features) | A set of examples that can be used to try features in yoink |
 
