@@ -29,3 +29,10 @@ There are a few ways in which you can process cml files with Yoink.
   finally,
 
   ``` ./gradlew yoink ```
+
+# Output
+ The output is returned to you as a cml file with the results already inside the file. 
+ 
+ We decided to keep the inputs with the output for simplicity. 
+
+ 
