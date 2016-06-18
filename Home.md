@@ -1,6 +1,6 @@
 #TOC
 
-@Users
+# @Users
 
 | Page | Description |
 | ------------- |-------------|
@@ -8,7 +8,7 @@
 |[Options](https://github.com/wallerlab/yoink/wiki/options) | An explanation of each of the options available in yoink |
 |[Features](https://github.com/wallerlab/yoink/wiki/features) | The various features inside yoink and their citations  |
 
-@Developers
+# @Developers
 
 | Page | Description |
 | ------------- |-------------|
