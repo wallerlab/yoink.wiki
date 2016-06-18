@@ -1,9 +1,15 @@
 #TOC
+
+Users
 | Page | Description |
 | ------------- |-------------|
 |[Adaptive](https://github.com/wallerlab/yoink/wiki/adaptive) | A short description on how adaptive QM/MM work. |
 |[Options](https://github.com/wallerlab/yoink/wiki/options) | An explanation of each of the options available in yoink |
 |[Features](https://github.com/wallerlab/yoink/wiki/features) | The various features inside yoink, and their citations  |
+
+Developers
+| Page | Description |
+| ------------- |-------------|
 |[Structure](https://github.com/wallerlab/yoink/wiki/structure) | An overview of the modules and sequence diagrams |
 |[Testing](https://github.com/wallerlab/yoink/wiki/testing) | An explanation on how to publish artifacts from yoink |
 |[JavaDocs](https://github.com/wallerlab/yoink/wiki/javadocs) | A description on how to use the javadocs in yoink |
