@@ -1,5 +1,5 @@
 # Features
-### -	Adaptive QM/MM partitioning methods
+### 	Adaptive QM/MM partitioning methods
 Its main feature is to do density based adaptive QM/MM partitioning. Also distance and number based partitioning methods are available.
 
 | Partitioning    | Citation           | 
@@ -10,7 +10,7 @@ Its main feature is to do density based adaptive QM/MM partitioning. Also distan
 
 
  
-### -	Smoothing methods
+### 	Smoothing methods
  Methods to alleviate the discontinuity problem:
 
 | Adaptive | Citation |
@@ -19,7 +19,7 @@ Its main feature is to do density based adaptive QM/MM partitioning. Also distan
 | Difference-Based Adaptive Soltuion | Bulo, Rosa E., et al. "Toward a practical method for adaptive QM/MM simulations." Journal of Chemical Theory and Computation 5.9 (2009): 2212-2221.|
 
 
-### -	Clustering methods
+### 	Clustering methods
 | Clustering | Citation |
 | ------------- |-------------|
 | Louvain | Vincent D Blondel, Jean-Loup Guillaume, Renaud Lambiotte, Etienne Lefebvre, Journal of Statistical Mechanics: Theory and Experiment 2008 (10), P10008 (12pp) doi: 10.1088/1742-5468/2008/10/P10008 |
