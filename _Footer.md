@@ -1,1 +1,1 @@
-Feedback is welcomed, 
+[Feedback?](https://github.com/wallerlab/yoink/issues)
