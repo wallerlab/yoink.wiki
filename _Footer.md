@@ -1,1 +1,1 @@
-![Min Zheng](https://github.com/wallerlab/wallerlab.github.io/blob/master/images/team/min_zheng.jpg)
+Feedback is welcomed, 
