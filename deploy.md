@@ -1,0 +1,1 @@
+The maven repository plugin for gradle is used to publish yoink.
