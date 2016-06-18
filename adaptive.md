@@ -8,3 +8,7 @@ To overcome this shortcoming and to investigate non-localized active regions mor
 
 ### Partitioning
 Partitioning the system into QM and MM regions is reliant upon a partitioning criterion, and to date adaptive schemes can be categorized as either distance-based or number-based  approaches. This former scheme defines the distance cut-off between the position of each molecule and the centre of QM core region, and the later scheme is defined by predefining the total number of molecules that are incorporated into the QM region.
+
+We have been developing alternative partitioning schemes for adaptive QM/MM. We have labelled them as DBA (Density-Based Adaptive)-QM/MM. This type of scheme requires a model of the density for both the QM and the MM regions, and the simplest approach is to assume an atom-centred superposition of spherical gas-phase neutral atomic densities, i.e. a promolecular density. 
+
+The non-covalent interaction (NCI) index was originally introduced by Johnson and co-workers,  for studying hydrogen bonding, dispersion, and steric clashes in quantum chemically derived electron densities. We have now re-cast the NCI index to be our first density based partitioning criteria for adaptive QM/MM investigations of chemical systems. 
