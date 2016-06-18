@@ -1,6 +1,6 @@
 [Adaptive QM/MM Methods](http://onlinelibrary.wiley.com/doi/10.1002/wcms.1255/abstract)
 #TOC
-| Page | description |
+| Page | Description |
 | ------------- |-------------|
 |[Options](https://github.com/wallerlab/yoink/wiki/options) | An explanation of each of the options available in yoink |
 |[Features](https://github.com/wallerlab/yoink/wiki/feautres) | The various feautres inside yoink, and their citations  |
