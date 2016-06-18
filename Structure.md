@@ -21,8 +21,7 @@ Yoink is based on Spring batch. The jobs are read, processed, and written.
 
 # Sequence Diagram
 
-![yoink.png](https://github.com/wallerlab/yoink/blob/master/yoink-sequence.png)
-
+![yoink-sequence](https://cloud.githubusercontent.com/assets/13583117/16172078/9668032e-35b2-11e6-9cdc-0839dbdd1e6d.png)
 
 ### -	Regionizer zoom-in
 
