@@ -1,1 +1,1 @@
-The maven repository plugin for gradle will be used to publish yoink.
+Yoink needs to be deployed.
