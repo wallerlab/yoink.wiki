@@ -1,6 +1,6 @@
 
 ### -	Partitioning methods
-Its main feature is to do density based adaptive QM/MM partitioning. Also distance and number based partitioning methods are available. 
+Methods to separate an entire molecules system in to distinct regions. 
 
 | Partitioning    | Citation           | 
 | -------------   |-------------|
