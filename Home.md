@@ -1,6 +1,6 @@
 #TOC
 
-# @Users
+# Users
 
 | Page | Description |
 | ------------- |-------------|
@@ -10,7 +10,7 @@
 |[Tutorial](https://github.com/wallerlab/yoink/wiki/tutorial) | A very short getting started guide on using yoink |
 |[Examples](https://github.com/wallerlab/yoink/wiki/examples) | A set of examples that can be used to try features in yoink |
 
-# @Developers
+# Developers
 
 | Page | Description |
 | ------------- |-------------|
