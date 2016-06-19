@@ -1,5 +1,5 @@
 
-### -	Adaptive QM/MM partitioning methods
+### -	Partitioning methods
 Its main feature is to do density based adaptive QM/MM partitioning. Also distance and number based partitioning methods are available. 
 
 | Partitioning    | Citation           | 
