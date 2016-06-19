@@ -1,0 +1,29 @@
+# Examples
+1. after gradle build is finished, go to folder "examples"
+
+ `cd examples `
+
+2.  copy the executable jar file "build/libs/Yoink-{version}.jar" to current folder
+
+ ` cp  ../build/libs/Yoink-{version}.jar ./ `
+
+3. make a new folder called "inputs"
+
+ ` mkdir inputs `
+
+4. copy example input xml files in "src/main/resources" to new built folder "./inputs"
+
+ ` copy ../src/main/resources/* ./inputs`
+
+5. make a new folder called "outputs"
+
+ ` mkdir outputs`
+
+6. run examples
+
+   do do adaptive QM/MM paritioning, set spring.batch.job.names=batch in `application.properties` file
+   
+   to do clustering based on non-covalent interaction, set spring.batch.job.names=clustering
+   
+ ` java -jar Yoink-{version}.jar`
+
