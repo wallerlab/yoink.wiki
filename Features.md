@@ -1,6 +1,6 @@
 
 ### -	Partitioning methods
-Methods to separate an entire molecules system in to distinct regions. 
+Methods to separate an entire molecular system in to distinct regions. 
 
 | Partitioning    | Citation           | 
 | -------------   |-------------|
