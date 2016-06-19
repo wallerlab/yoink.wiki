@@ -33,6 +33,6 @@ One challenge in density-based adaptive partitioning is computational expense. B
 
 ![voronoi-partition 006](https://cloud.githubusercontent.com/assets/13583117/16172184/893be9ec-35b5-11e6-9a9b-56da570eeead.jpeg)
 
-
+![voronoi-partition 008](https://cloud.githubusercontent.com/assets/13583117/16174499/c35d9f26-35f6-11e6-9500-6e292a7880af.jpeg)
 
 
