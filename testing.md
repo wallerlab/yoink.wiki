@@ -1,3 +1,4 @@
+Testing is carried out using the [Spock Framework](https://github.com/spockframework)
 
 ###1. Cloning
 To obtain a copy of the source code, please enter the following [git](https://git-scm.com/) command:
