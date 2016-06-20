@@ -24,6 +24,6 @@ this will create an output file.
 
 
 ## Web service
-[Download Scripts](wallerlab.github.io/yoink/scripts/scripts.tar.gz)
+[Download Scripts](https://wallerlab.github.io/yoink/scripts/scripts.tar.gz)
 
 
