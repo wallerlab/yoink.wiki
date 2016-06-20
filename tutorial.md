@@ -2,9 +2,9 @@
 
 ### Installation:
 
-```git clone https://github.com/wallerlab/yoink.git 
-cd yoink
-./gradlew yoink``` 
+```git clone https://github.com/wallerlab/yoink.git```
+```cd yoink```
+```./gradlew yoink``` 
 
 
 yoink is a program for carrying out adaptive QM/MM calculations. 
