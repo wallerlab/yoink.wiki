@@ -1,3 +1,13 @@
+Set of examples for Yoink
+
+|[Aro](https://github.com/wallerlab/yoink/wiki/adaptive) | A small example for?? |
+|[Bro](https://github.com/wallerlab/yoink/wiki/features) | Another small example for?  |
+
+
+
+
+
+
 # Examples
 1. after gradle build is finished, go to folder "examples"
 
