@@ -1,5 +1,7 @@
 Set of examples for Yoink
 
+| Example | Description |
+| ------------- |-------------|
 |[Aro](https://github.com/wallerlab/yoink/wiki/adaptive) | A small example for?? |
 |[Bro](https://github.com/wallerlab/yoink/wiki/features) | Another small example for?  |
 
