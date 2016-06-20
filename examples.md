@@ -3,7 +3,7 @@ Set of examples for Yoink
 | Download | Description |
 | ------------- |-------------|
 |[aro.xml.gz](https://github.com/wallerlab/yoink/files/322765/aro.xml.gz) | A small example for?? |
-|[Bro](https://github.com/wallerlab/yoink/wiki/features) | Another small example for?  |
+|[bro.xml.gz](https://github.com/wallerlab/yoink/files/322768/bro.xml.gz) | Another small example for?  |
 
 
 
