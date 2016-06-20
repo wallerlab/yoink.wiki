@@ -1,5 +1,8 @@
 # A simple tutorial for running yoink
 
+Yoink is a program for carrying out adaptive QM/MM calculations. 
+
+
 ### Installation:
 
 ```git clone https://github.com/wallerlab/yoink.git```
@@ -9,8 +12,8 @@
 ```./gradlew yoink``` 
 
 
-yoink is a program for carrying out adaptive QM/MM calculations. 
 
+### Running 
 It takes an input (CML format) and processes this to produce an output (CML format).
 
 yoink input 
