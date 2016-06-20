@@ -26,10 +26,15 @@ A fully functioning version of yoink will be made available to use as a web serv
 
 Please click on [Download Scripts](https://wallerlab.github.io/yoink/scripts/scripts.tar.gz)
 
-To make the script executable: ``` chmod +x yoink_ws ``` 
+To make the script executable: 
 
-then ```./yoink_ws input```
+``` chmod +x yoink_ws ``` 
 
+then
+
+ ```./yoink_ws input```
+
+where ```input``` is you CML input file.
 
 ### Installation:
 
@@ -46,7 +51,11 @@ It takes an input (CML format) and processes this to produce an output (CML form
 
 ```./gradlew yoink input ```
 
+where ```input``` is you CML input file.
+
 this will create an output file. 
+
+  ``` output```
 
 It's just that simple.
 
