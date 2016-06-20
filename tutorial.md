@@ -9,7 +9,7 @@ Yoink is a program for carrying out adaptive QM/MM calculations.
 
 ```cd yoink```
 
-```./gradlew clean build``` 
+```./gradlew yoink``` 
 
 
 
