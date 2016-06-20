@@ -3,9 +3,7 @@
 ### Installation:
 
 ```git clone https://github.com/wallerlab/yoink.git 
-
 cd yoink
-
 ./gradlew yoink``` 
 
 
