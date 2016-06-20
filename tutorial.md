@@ -9,14 +9,14 @@ Yoink is a program for carrying out adaptive QM/MM calculations.
 
 ```cd yoink```
 
-```./gradlew yoink``` 
+```./gradlew clean build``` 
 
 
 
 ### Running 
 It takes an input (CML format) and processes this to produce an output (CML format).
 
-yoink input 
+```./gradlew yoink input ```
 
 this will create an output file. 
 
