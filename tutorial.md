@@ -36,7 +36,7 @@ then
 
 where ```input``` is you CML input file.
 
-### Installation:
+### Local Installation:
 
 Do you want something more performant? then try a local installation of yoink. 
 
@@ -44,18 +44,9 @@ Do you want something more performant? then try a local installation of yoink.
 
 ```cd yoink```
 
-```./gradlew yoink``` 
+```./gradlew yoink input ``` 
 
-### Running 
 It takes an input (CML format) and processes this to produce an output (CML format).
-
-```./gradlew yoink input ```
-
-where ```input``` is you CML input file.
-
-this will create an output file. 
-
-  ``` output```
 
 It's just that simple.
 
