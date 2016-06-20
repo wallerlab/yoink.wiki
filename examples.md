@@ -2,7 +2,7 @@ Set of examples for Yoink
 
 | Download | Description |
 | ------------- |-------------|
-|[Aro](https://github.com/wallerlab/yoink/wiki/adaptive) | A small example for?? |
+|[aro.xml.gz](https://github.com/wallerlab/yoink/files/322765/aro.xml.gz) | A small example for?? |
 |[Bro](https://github.com/wallerlab/yoink/wiki/features) | Another small example for?  |
 
 
