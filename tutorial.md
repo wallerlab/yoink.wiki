@@ -3,6 +3,8 @@
 Yoink is a program for carrying out adaptive QM/MM calculations. 
 
 
+## Local  
+
 ### Installation:
 
 ```git clone https://github.com/wallerlab/yoink.git```
