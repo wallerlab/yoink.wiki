@@ -5,24 +5,31 @@ Yoink is a program for carrying out adaptive QM/MM calculations.
 
 ## Drag and Drop  
 
-This means you can try it out, with almost zero effort.
+Want something simple?
  
 Simply drop a cml file onto the uploader space, and yoink will partition the system for you. 
+
+
+
+Once the file has been processed, drag the result file back to your local computer.
+
+
 
 This means you can try out yoink, with almost zero effort.
 
 
 ## Web service
-A fully functioning version of yoink is available to use as a web service.
 
-Please click on the download,  
- 
-[Download Scripts](https://wallerlab.github.io/yoink/scripts/scripts.tar.gz)
+Do you want more programatic control?
+
+A fully functioning version of yoink will be made available to use as a web service.
+
+Please click on [Download Scripts](https://wallerlab.github.io/yoink/scripts/scripts.tar.gz)
 
 
 ### Installation:
 
-Want something more performant? then try a local installation of yoink. 
+Do you want something more performant? then try a local installation of yoink. 
 
 ```git clone https://github.com/wallerlab/yoink.git```
 
