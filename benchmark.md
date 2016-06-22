@@ -12,7 +12,8 @@ this takes a long long time to perform the benchmarks.
 
 The parameters for the JMH benchmarks can be adjusted in the build.gradle file. They are inside the yoink-core-benchmark block:
 
-```jmh {
+```
+jmh {
 		include = 'org\\.wallerlab\\.yoink\\.benchmark\\.*'
 		zip64 = true
 		iterations = 5 // Number of measurement iterations to do.
@@ -20,4 +21,5 @@ The parameters for the JMH benchmarks can be adjusted in the build.gradle file. 
 		warmupForks = 0 // How many warmup forks to make for a single benchmark. 0 to disable warmup forks.
 		warmupIterations = 3 // Number of warmup iterations to do.
 		warmupBatchSize = 5 // Warmup batch size: number of benchmark method calls per operation.
-	}```
+	}
+```
