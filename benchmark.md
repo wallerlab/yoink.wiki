@@ -23,3 +23,5 @@ jmh {
 		warmupBatchSize = 5 // Warmup batch size: number of benchmark method calls per operation.
 	}
 ```
+
+The benchmarks can be used to select the most performant way to complete a task. 
