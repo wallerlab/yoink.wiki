@@ -17,3 +17,8 @@ The variants all extend the **InteractionBasedRegionizer**.
 ``` 
     regionizerService.regionize();
 ```
+
+# Regionizer zoom-in
+
+
+![regionizer](https://cloud.githubusercontent.com/assets/13583117/16174495/837cf370-35f6-11e6-8d60-218d1eb4b12f.png)
