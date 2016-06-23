@@ -21,6 +21,32 @@ Firstly, the molecular system is translated to a MolecularSystem.
    </moleculeList>
 </cml>
 ```
+
+To create a fully populated MolecularSystem
+
+```
+public interface MolecularSystem {
+
+	/**
+	 * get all the atoms in the molecule system
+	 * 
+	 * @return a list of atoms, -
+	 *         {@link Atom}
+	 */
+	List<Atom> getAtoms();
+
+	/**
+	 * get all molecules in the molecule system
+	 * 
+	 * @return a lsit of molecules, -
+	 *         {@link Molecule}
+	 */
+	 List<Molecule> getMolecules();
+
+}
+```
+
+
 Secondly, the optional parameters inside the CML file are then translated to a parameters domain model. 
 
 ``` 
