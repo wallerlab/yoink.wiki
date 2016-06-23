@@ -25,6 +25,9 @@ Firstly, the molecular system is translated to a MolecularSystem.
 To create a fully populated MolecularSystem
 
 ```
+/**
+ * this interface is for domain model MolecularSystem
+ */
 public interface MolecularSystem {
 
 	/**
