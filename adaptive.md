@@ -12,3 +12,7 @@ Partitioning the system into QM and MM regions is reliant upon a partitioning cr
 We have been developing alternative partitioning schemes for adaptive QM/MM. We have labelled them as DBA (Density-Based Adaptive)-QM/MM. This type of scheme requires a model of the density for both the QM and the MM regions, and the simplest approach is to assume an atom-centred superposition of spherical gas-phase neutral atomic densities, i.e. a promolecular density. 
 
 The non-covalent interaction (NCI) index was originally introduced by Johnson and co-workers,  for studying hydrogen bonding, dispersion, and steric clashes in quantum chemically derived electron densities. We have now re-cast the NCI index to be our first density based partitioning criteria for adaptive QM/MM investigations of chemical systems. 
+
+
+## This is our overall approach
+![waller_yoink_github 012](https://cloud.githubusercontent.com/assets/13583117/16301473/28c58ef8-3978-11e6-9c34-d8e05720ef71.jpeg)
