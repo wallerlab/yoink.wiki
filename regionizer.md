@@ -7,11 +7,12 @@ A regionizers job to place each and every molecule in a molecular system into ea
 ## Code example:
 
 ``` 
- Job job;
+ Regionizer regionizer = new CompositeRegionizer();
 
- Regionizer regionizer = new DistanceBasedRegionizer();
- regionizer.regionize(job);
-
+ public Job regionize(Job job){
+     regionizer.regionize(job);
+     return job;
+    }
 ```
 
 
