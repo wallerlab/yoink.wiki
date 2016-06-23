@@ -1,5 +1,5 @@
 
-# Overview
+# Flow
 
 * An input file is read using a [Reader](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemReader.html) 
 * then processed using a composite [Processor](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemProcessor.html)
@@ -13,8 +13,6 @@ Yoink contains a set of custom processors for you to achieve a number of tasks:
 * RegionizerProcessor separates a molecular system into a number of regions that are requested. This is carried out by using a PreRegionizer, CompositeRegionizer,and a postRegionizer.  
 
 * SmoothnerProcessor computes the QM, MM, and QM/MM components, and scales them according to the chose SmoothnerProcessor. 
-
-
 
 
 # Sequence Diagram
