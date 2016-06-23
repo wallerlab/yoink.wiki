@@ -77,3 +77,12 @@ Secondly, the optional parameters inside the CML file are then translated to a p
     <parameter name="OUTPUT_FOLDER" value="./outputs" />
 </parameterList>
 ```
+
+## Example code
+ 
+```
+new Job();
+molecularTranslator.translate();
+parameterTranslator.translate();
+
+```
