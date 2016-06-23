@@ -43,7 +43,7 @@ Yoink has a set of custom processors for a number of tasks:
 
 * SmoothnerProcessor computes the QM, MM, and QM/MM components, and scales them according to the chose SmoothnerProcessor. 
 
-The parameter based which includes the distance, number and size based variants. The two variants extend the parent ParamterBasedRegionizer. 
+
 
 
 The density based which includes DensityBasedRegionizer and  AdaptiveRegionizer (delegates to a density partitioner)
