@@ -1,18 +1,17 @@
 # RegionizerProcessor
 
-The **Parameter-based** which includes the **Distance**, **Number** and **Size** Processors.
+The **parameter-based** which includes the **Distance**, **Number** and **Size** Processors.
 
 The **density-based** extends the parent **ParamterBasedRegionizer**. 
 
 
 The density based which includes DensityBasedRegionizer and  AdaptiveRegionizer (delegates to a density partitioner)
-
-
-The **Density**, **DORI** and **SEDD** variants. The variants all extend the **InteractionBasedRegionizer**. 
-
 The regionizers are themselves using a composite pattern, with components being used. Example components include
 
-The smootheners are for adaptive qm/mm. there are a number of options. Hotspot, pap, sap, buffered...etc
+The **Density**, **DORI** and **SEDD** variants. 
+The variants all extend the **InteractionBasedRegionizer**. 
+
+
  
 
 ``` 
