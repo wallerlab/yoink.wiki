@@ -81,8 +81,7 @@ Secondly, the optional parameters inside the CML file are then translated to a p
 ## Example code
  
 ```
-new Job();
-molecularTranslator.translate();
-parameterTranslator.translate();
-
+Job job = new Job();
+job.setMolecularSystem(molecularTranslator.translate(input));
+job.setParameters(parameterTranslator.translate(input);
 ```
