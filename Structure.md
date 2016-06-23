@@ -33,5 +33,9 @@ There are two types of regionizers.
 
 The parameter based which includes the distance, number and size based variants. The two variants extend the parent ParamterBasedRegionizer. 
 
-The density based which includes the density, dori and sedd variants. THe variants all extend the InteractionBasedRegionizer. 
+The density based which includes DensityBasedRegionizer and  AdaptiveRegionizer (delegates to a density partitioner)
 
+
+the density, dori and sedd variants. THe variants all extend the InteractionBasedRegionizer. 
+
+THe regionizers are themselves using a composite pattern, with components being used. Example components include 
