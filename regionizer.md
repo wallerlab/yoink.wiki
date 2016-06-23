@@ -4,6 +4,14 @@
 
 A regionizers job to place each and every molecule in a molecular system into each of the available regions. This criteria is based on user-definable parameters or on an analysis on the molecular system.   
 
+## Variants
+
+The **parameter-based** which includes the **Distance**, **Number** and **Size** Processors.
+
+The **density-based** extends the parent **ParamterBasedRegionizer**. 
+
+
+
 ## Code example:
 
 Java:
@@ -25,10 +33,6 @@ Spring:
  }
 ```
 
-
-The **parameter-based** which includes the **Distance**, **Number** and **Size** Processors.
-
-The **density-based** extends the parent **ParamterBasedRegionizer**. 
 
 
 The density based which includes DensityBasedRegionizer and  AdaptiveRegionizer (delegates to a density partitioner)
