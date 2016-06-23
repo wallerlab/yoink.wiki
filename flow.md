@@ -15,6 +15,14 @@ Yoink contains a set of custom processors for you to achieve a number of tasks:
 * SmoothnerProcessor computes the QM, MM, and QM/MM components, and scales them according to the chose SmoothnerProcessor. 
 
 
+## Pesudocode
+```
+  job.read()
+     .process(regionize)
+     .process(smoothen)
+     .process(cluster)
+     .write();
+```
 # Sequence Diagram
 
 ![yoink-sequence](https://cloud.githubusercontent.com/assets/13583117/16172078/9668032e-35b2-11e6-9cdc-0839dbdd1e6d.png)
