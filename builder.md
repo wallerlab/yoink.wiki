@@ -6,6 +6,21 @@ This is currently carried out as a two step process.
 
 Firstly, the molecular system is translated to a MolecularSystem. 
 
+```
+<?xml version="1.0"?>
+<cml xmlns="http://www.xml-cml.org/schema">
+<!-- <molecule id="Region Name" ref="smooth factor for buffer molecules"> -->
+   <moleculeList>
+     <molecule id="MM">
+       <atomArray>
+	 <atom id="11" elementType="O" x3="4.790" y3="5.670" z3="17.230"></atom>
+	 <atom id="12" elementType="H" x3="4.270" y3="5.950" z3="16.470"></atom>
+	 <atom id="13" elementType="H" x3="4.430" y3="4.820" z3="17.460"></atom>
+	</atomArray>
+      </molecule>
+   </moleculeList>
+</cml>
+```
 Secondly, the optional parameters inside the CML file are then translated to a parameters domain model. 
 
 ``` 
