@@ -2,7 +2,7 @@
 
 ## Background
 
-A regionizers job to place each and every molecule in a molecular system into each of the available regions. This criteria is based on user-definable parameters or analysis on the molecular system.   
+A regionizers job to place each and every molecule in a molecular system into each of the available regions. This criteria is based on user-definable parameters or on an analysis on the molecular system.   
 
 ## Code example:
 
