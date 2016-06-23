@@ -15,6 +15,7 @@
 | Page | Description |
 | ------------- |-------------|
 |[Structure](https://github.com/wallerlab/yoink/wiki/structure) | An overview of the modules and sequence diagrams |
+|[Flow](https://github.com/wallerlab/yoink/wiki/flow) | The sequence of steps carried out in yoink |
 |[Testing](https://github.com/wallerlab/yoink/wiki/testing) | An explanation on how to publish artifacts from yoink |
 |[JavaDocs](https://github.com/wallerlab/yoink/wiki/javadocs) | A description on how to use the javadocs in yoink |
 |[Benchmark](https://github.com/wallerlab/yoink/wiki/benchmark) | An overview on how benchmarks are carried out in yoink |
