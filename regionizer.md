@@ -6,15 +6,24 @@ A regionizers job to place each and every molecule in a molecular system into ea
 
 ## Code example:
 
+Java:
 ``` 
  Regionizer regionizer = new CompositeRegionizer();
 
  public Job regionize(Job job){
-     regionizer.regionize(job);
-     return job;
-    }
+     return regionizer.regionize(job);
+ }
 ```
 
+Spring:
+``` 
+ @Autowired 
+ Regionizer regionizer;
+
+ public Job regionize(Job job){
+     return regionizer.regionize(job);
+ }
+```
 
 
 The **parameter-based** which includes the **Distance**, **Number** and **Size** Processors.
