@@ -31,9 +31,16 @@ Yoink is based on Spring batch. The jobs are read, processed, and written.
 
 
 
-An input is read using a [ItemReader](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemReader.html) and processesed using a configured [ItemProcessor](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemProcessor.html) before being written by a [ItemWriter](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemWriter.html)
+An input is read using a [ItemReader](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemReader.html) and processed using a composite [ItemProcessor](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemProcessor.html) before being written by a [ItemWriter](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemWriter.html)
 
+Yoink has two types of Readers currently configured. A file based and a Jms based reader.
 
+Yoink has a set of custom processors for a number of tasks. 
+
+* Our BuilderProcessor is a mapper for translating from CML to our own domain model.
+It carries out a MoleculeTranslator and a ParameterTranslator. 
+
+*
 There are two types of regionizers. 
 
 The parameter based which includes the distance, number and size based variants. The two variants extend the parent ParamterBasedRegionizer. 
