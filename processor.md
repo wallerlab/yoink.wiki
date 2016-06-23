@@ -15,11 +15,11 @@ Smoothner computes the QM, MM, and QM/MM components, and scales them according t
 
 Batch.config 
 ```
-       @Bean
-	ItemProcessor<JAXBElement, Job> compositeProcessor(){
-		CompositeItemProcessor compositeProcessor = new CompositeItemProcessor();
-		compositeProcessor.setDelegates(new Array[] {BUILDER,REGIONIZER,SMOOTHNER.CLUSTER,WRAPPER});
-		return compositeProcessor;
-	}
+    @Bean
+    ItemProcessor<JAXBElement, Job> compositeProcessor(){
+        CompositeItemProcessor compositeProcessor = new CompositeItemProcessor();
+        compositeProcessor.setDelegates(new Array[] {BUILDER,REGIONIZER,SMOOTHNER.CLUSTER,WRAPPER});
+        return compositeProcessor;
+    }
 
 ````
