@@ -21,5 +21,4 @@ Batch.config
         compositeProcessor.setDelegates(new Array[] {BUILDER,REGIONIZER,SMOOTHNER.CLUSTER,WRAPPER});
         return compositeProcessor;
     }
-
 ````
