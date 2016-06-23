@@ -10,3 +10,22 @@ Builder is a mapper for translating from CML to our own domain model. It carries
 Regionizer separates a molecular system into a number of regions that are requested. This is carried out by using a PreRegionizer, CompositeRegionizer,and a postRegionizer.
 
 Smoothner computes the QM, MM, and QM/MM components, and scales them according to the chosen Smoothner.
+
+## Code example
+
+Batch.config 
+```
+       @Bean
+	ItemProcessor<JAXBElement, Job> compositeProcessor(){
+		CompositeItemProcessor compositeProcessor = new CompositeItemProcessor();
+		List<ItemProcessor> processors = new ArrayList<ItemProcessor>();
+		processors.add(builderProcessor);
+		processors.add(regionizerProcessor);
+		processors.add(smoothnerProcessor);
+		processors.add(clusterProcessor);
+		processors.add(wrapperProcessor);
+		compositeProcessor.setDelegates(processors);
+		return compositeProcessor;
+	}
+
+````
