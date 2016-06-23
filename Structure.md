@@ -35,15 +35,16 @@ An input is read using a [ItemReader](http://docs.spring.io/spring-batch/trunk/a
 
 Yoink has two types of Readers currently configured. A file based and a Jms based reader.
 
-Yoink has a set of custom processors for a number of tasks. 
+Yoink has a set of custom processors for a number of tasks: 
 
-* Our BuilderProcessor is a mapper for translating from CML to our own domain model.
-It carries out a MoleculeTranslator and a ParameterTranslator. 
+* BuilderProcessor is a mapper for translating from CML to our own domain model. It carries out a MoleculeTranslator and a ParameterTranslator. 
 
-*
-There are two types of regionizers. 
+* RegionizerProcessor separates a molecular system into a number of regions that are requested. This is carried out by using a PreRegionizer, CompositeRegionizer,and a postRegionizer.  
+
+* SmoothnerProcessor computes the QM, MM, and QM/MM components, and scales them according to the chose SmoothnerProcessor. 
 
 The parameter based which includes the distance, number and size based variants. The two variants extend the parent ParamterBasedRegionizer. 
+
 
 The density based which includes DensityBasedRegionizer and  AdaptiveRegionizer (delegates to a density partitioner)
 
