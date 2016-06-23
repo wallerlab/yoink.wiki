@@ -34,17 +34,10 @@ Spring:
 ```
 
 
+## Impl. Details:
 
-The density based which includes DensityBasedRegionizer and  AdaptiveRegionizer (delegates to a density partitioner)
-The regionizers are themselves using a composite pattern, with components being used. Example components include
+The density based regionizers are currently the DensityBasedRegionizer and  AdaptiveRegionizer  extend the **InteractionBasedRegionizer**. These regionizers delegate to a density partitioner, and are themselves using a composite pattern, with  **Density**, **DORI** and **SEDD**  based components.
 
-The **Density**, **DORI** and **SEDD** variants. 
-The variants all extend the **InteractionBasedRegionizer**. 
-
-
-``` 
-    regionizerService.regionize();
-```
 
 
 ![](https://cloud.githubusercontent.com/assets/13583117/16174495/837cf370-35f6-11e6-8d60-218d1eb4b12f.png)
