@@ -36,7 +36,7 @@ then
 
 where ```input``` is you CML input file.
 
-### Local Installation:
+### Local Installation
 
 Do you want something more performant? then try a local installation of yoink. 
 
