@@ -4,7 +4,16 @@
 
 A regionizers job to place each and every molecule in a molecular system into each of the available regions. This criteria is based on user-definable parameters or analysis on the molecular system.   
 
-## Options
+## Code example:
+
+``` 
+ Job job;
+
+ Regionizer regionizer = new DistanceBasedRegionizer();
+ regionizer.regionize(job);
+
+```
+
 
 
 The **parameter-based** which includes the **Distance**, **Number** and **Size** Processors.
