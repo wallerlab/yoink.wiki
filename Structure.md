@@ -24,12 +24,9 @@ Yoink is based on Spring batch. The jobs are read, processed, and written.
 
 ![yoink-sequence](https://cloud.githubusercontent.com/assets/13583117/16172078/9668032e-35b2-11e6-9cdc-0839dbdd1e6d.png)
 
-### -	Regionizer zoom-in
 
 
-![regionizer](https://cloud.githubusercontent.com/assets/13583117/16174495/837cf370-35f6-11e6-8d60-218d1eb4b12f.png)
-
-
+# Regionizer zoom-in
 
 An input is read using a [ItemReader](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemReader.html) and processed using a composite [ItemProcessor](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemProcessor.html) before being written by a [ItemWriter](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemWriter.html)
 
