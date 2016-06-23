@@ -28,3 +28,10 @@ Yoink is based on Spring batch. The jobs are read, processed, and written.
 
 
 ![regionizer](https://cloud.githubusercontent.com/assets/13583117/16174495/837cf370-35f6-11e6-8d60-218d1eb4b12f.png)
+
+There are two types of regionizers. 
+
+The parameter based which includes the distance based and the number based variants. The two variants extend the parent ParamterBasedRegionizer. 
+
+The density based which includes the density, dori and sedd variants. THe variants all extend the InteractionBasedRegionizer. 
+
