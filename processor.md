@@ -17,8 +17,8 @@ Batch.config
 ```
     @Bean
     ItemProcessor<JAXBElement, Job> compositeProcessor(){
-        CompositeItemProcessor compositeProcessor = new CompositeItemProcessor();
-        compositeProcessor.setDelegates(new Array[] {BUILDER,REGIONIZER,SMOOTHNER.CLUSTER,WRAPPER});
-        return compositeProcessor;
+        CompositeItemProcessor processor = new CompositeItemProcessor();
+        processor.setDelegates(new Array[] {BUILDER,REGIONIZER,SMOOTHNER.CLUSTER,WRAPPER});
+        return processor;
     }
 ````
