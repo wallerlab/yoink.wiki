@@ -1,7 +1,12 @@
-Yoink contains a set of custom processors for you to achieve a number of tasks:
+# Processors
 
-BuilderProcessor is a mapper for translating from CML to our own domain model. It carries out a MoleculeTranslator and a ParameterTranslator.
+Yoink contains a set of custom processors for you to achieve a number of tasks.
 
-RegionizerProcessor separates a molecular system into a number of regions that are requested. This is carried out by using a PreRegionizer, CompositeRegionizer,and a postRegionizer.
+## Vairants
 
-SmoothnerProcessor computes the QM, MM, and QM/MM components, and scales them according to the chose SmoothnerProcessor.
+
+Builder is a mapper for translating from CML to our own domain model. It carries out a MoleculeTranslator and a ParameterTranslator.
+
+Regionizer separates a molecular system into a number of regions that are requested. This is carried out by using a PreRegionizer, CompositeRegionizer,and a postRegionizer.
+
+Smoothner computes the QM, MM, and QM/MM components, and scales them according to the chosen Smoothner.
