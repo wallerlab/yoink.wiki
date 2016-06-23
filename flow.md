@@ -1,11 +1,10 @@
 
 # Regionizer zoom-in
 
-* An input file is read using a [ItemReader](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemReader.html) 
-* then processed using a composite [ItemProcessor](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemProcessor.html)
-*  and then written by a [ItemWriter](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemWriter.html)
+* An input file is read using a [Reader](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemReader.html) 
+* then processed using a composite [Processor](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemProcessor.html)
+*  and then written by a [Writer](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemWriter.html)
 
-Yoink has two types of Readers currently configured. A file based and a Jms based reader.
 
 Yoink contains a set of custom processors for you to achieve a number of tasks: 
 
