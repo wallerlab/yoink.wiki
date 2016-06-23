@@ -45,13 +45,3 @@ Yoink has a set of custom processors for a number of tasks:
 
 
 
-
-The density based which includes DensityBasedRegionizer and  AdaptiveRegionizer (delegates to a density partitioner)
-
-
-the density, dori and sedd variants. THe variants all extend the InteractionBasedRegionizer. 
-
-THe regionizers are themselves using a composite pattern, with components being used. Example components include
-
-THe smootheners are for adaptive qm/mm. there are a number of options. Hotspot, pap, sap, buffered...etc
- 
