@@ -1,6 +1,14 @@
 
 # Structure
-Subprojects in total:
+
+## Overview:
+* a gradle multi project build.
+* a single build.gradle file in the parent project. 
+* a standard java project structure. 
+* a travis continuous integration config file.
+
+
+### Subprojects:
 
 | Subproject              | Description        | 
 | -------------           |------------|
