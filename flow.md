@@ -1,5 +1,5 @@
 
-# Regionizer zoom-in
+# Overview
 
 * An input file is read using a [Reader](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemReader.html) 
 * then processed using a composite [Processor](http://docs.spring.io/spring-batch/trunk/apidocs/org/springframework/batch/item/ItemProcessor.html)
