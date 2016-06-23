@@ -16,7 +16,6 @@ Subprojects in total:
 |  yoink-core-plugin      |set up and execute external plugins |
 
 
-Yoink is based on Spring batch. The jobs are read, processed, and written. 
 
 
 
