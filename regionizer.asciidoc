@@ -1,6 +1,6 @@
 RegionizerProcessor
 
-The parameter based which includes the Distance, Number and Size based Processors.
+The **parameter based which includes the Distance, Number and Size based Processors.
 
 The density based two variants extend the parent ParamterBasedRegionizer. 
 
