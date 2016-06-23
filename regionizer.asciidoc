@@ -1,1 +1,3 @@
 RegionizerProcessor
+
+The parameter based which includes the distance, number and size based variants. The two variants extend the parent ParamterBasedRegionizer. 
