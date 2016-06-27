@@ -2,7 +2,7 @@
 
 A partitioner performs analysis and groups:
 
-distancePartitioner implements Partitioner.
+**distancePartitioner**
 
 ```
 regions.get(NONQM_CORE).forEach(molecule -> {
