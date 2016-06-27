@@ -2,31 +2,18 @@
 
 ## Background
 
-A regionizer's job to place each and every molecule in a molecular system into each of the available regions.
+A regionizer places each and every molecule in a molecular system into each of the request regions.
 
-This criteria is based on user-definable parameters or on an analysis on the molecular system.   
+This criteria is based on user-definable parameters (e.g. distance) or on a density-based analysis on the molecular system.   
 
 ## Variants
 
-The **parameter-based** which includes the **Distance**, **Number** and **Size** Processors.
+The **ParameterPartitioner** includes the **Distance**, **Number** and **Size** Processors.
 
-The **density-based**  is simply **DensityRegionizer** is a composite **BufferRegionizer** **ParamterBasedRegionizer**.
-
-The DensityPartitioner is for adaptive search region.
-The IntegrationParitioner is for DORI and SEDD based analysis. 
-
+The **DensityPartitioner**  includes  **DensityRegionizer** is  is for **electronic**, **DORI** and **SEDD** based analysis. 
 
 
 ## Code example:
-
-Java:
-``` 
- Regionizer regionizer = new CompositeRegionizer();
-
- public Job regionize(Job job){
-     return regionizer.regionize(job);
- }
-```
 
 Spring:
 ``` 
