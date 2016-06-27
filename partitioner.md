@@ -15,6 +15,8 @@ regions.get(NONQM_CORE).forEach(molecule -> {
 ```
 
 **Number Partitioner**
+Two thresholds are taken as user supplied inputs: qmNumber and BufferNumber. The molecules are sorted accorrding to the closest atom in each molecule to the center of the QM core region.  Then the molecules from the closest up to the QM number are included in the QM region, and the next molecule up to the buffer number are added into the buffer region.
+  
 ```
 sortedMolecules = regions.get(NONQM_CORE).sorted((molecule1, molecule2) -> {
     Double distance1 = closestDistance.calculate(centerOfMass, molecule1);
