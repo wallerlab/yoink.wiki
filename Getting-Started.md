@@ -33,9 +33,12 @@ There are a few ways in which you can process cml files with Yoink.
 # Output
  The output is returned to you as a cml file with the results being placed inside the file. 
  
- We decided to keep the inputs with the output for simplicity. An added bonus might be that, as long as you dont modify the file by had, the inputs should always match the outputs. This is not always the case with other styles of I/O,  for example 
+ We decided to keep the inputs with the output for simplicity. An added bonus might be that, as long as you dont modify the file by had, the inputs should always match the outputs.
+
+This is not always the case with other styles of I/O, for example 
 
 ``` ./program input > output``` .
 
-Can, and often does,  become decoupled over time. 
+Can, and often does, become decoupled over time. 
  
+@TODO - one sanity check could be to do a assert style job, where this is checked, the input matches the output. Would be at least a great trick for regression testing.
