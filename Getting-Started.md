@@ -18,7 +18,7 @@ There are a few ways in which you can process cml files with Yoink.
 
   [Download Web Service Scripts](http://yoink.wallerlab.org/scripts/scripts.tar.gz) 
 
-* The most efficent way to use Yoink is via the command line via a local installation.
+* The most efficent way to use Yoink is via a command line on a local installation.
 
   ``` git clone https://github.com/wallerlab/yoink.git ```
 
@@ -31,7 +31,7 @@ There are a few ways in which you can process cml files with Yoink.
   ``` ./gradlew yoink ```
 
 # Output
- The output is returned to you as a cml file with the results already inside the file. 
+ The output is returned to you as a cml file with the results being placed inside the file. 
  
  We decided to keep the inputs with the output for simplicity. 
 
