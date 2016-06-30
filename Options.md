@@ -1,4 +1,4 @@
-Important Options in Yoink:
+Important options in Yoink:
 
 | Name         | Description     | Options                       |
 | -------------|------------     | ------------                  |
