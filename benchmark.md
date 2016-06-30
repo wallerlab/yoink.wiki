@@ -1,6 +1,6 @@
 #Benchmark 
 
-Benchmark are carried out using the JMH micro benchmarking framework.
+Benchmarks are carried out using the JMH micro benchmarking framework.
 
 to run all benchmarks in yoink
 
@@ -24,4 +24,4 @@ jmh {
 	}
 ```
 
-The benchmarks can be used to select the most performant way to complete a task. 
+The benchmarks can be used to select the most performant way to complete a task.
