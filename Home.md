@@ -9,6 +9,7 @@
 |[Options](https://github.com/wallerlab/yoink/wiki/options) | An explanation on each of the important options available in yoink |
 |[Tutorial](https://github.com/wallerlab/yoink/wiki/tutorial) | A very short getting started guide on using yoink |
 |[Examples](https://github.com/wallerlab/yoink/wiki/examples) | A set of examples that can be used to try out some of the features in yoink |
+|[Areas](https://github.com/wallerlab/yoink/wiki/examples) | A list of possibly interesting areas where adaptive QM/MM methods might be applied |
 
 # Developers
 
