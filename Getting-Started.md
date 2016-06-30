@@ -37,5 +37,5 @@ There are a few ways in which you can process cml files with Yoink.
 
 ``` ./program input > output``` .
 
-Can be come de-coupled over time. 
+Can, and often does,  become decoupled over time. 
  
