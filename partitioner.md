@@ -47,4 +47,4 @@ We have developed an efficient density-based adaptive QM/MM partitioning methods
 ** Density **
 
 
-These developments are bringing us significantly closer to reaching the goal of Adaptive QM/MM based molecular dynamics simulations using interaction based partitioning. Density based partitioning is now comparable in computational expense to the simple distance criteria, but enables a partitioning to take place using a much richer model of molecular interactions.
+ Density based partitioning is now comparable in computational expense to the simple distance criteria, but enables a partitioning to take place using a much richer model of molecular interactions.
