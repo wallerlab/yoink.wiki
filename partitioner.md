@@ -2,6 +2,8 @@
 
 A partitioner performs analysis and adds molecules to the regions:
 
+![2nd_image_partitioning](https://cloud.githubusercontent.com/assets/13583117/16537836/0f4a5672-4042-11e6-9824-c14c7d19d587.png)
+
 **Distance Partitioner**
 
 Two thresholds are taken as user supplied inputs: qmThreshold and  bufferThreshold. Any molecule in the NON_QM_CORE region that is below the QmThreshold is placed into the adaptive QM region. If the molecule is above the QM Threshold, but below the Buffer threshold, then it is placed into the Buffer region. The center of mass is taken as the center of mass of 
