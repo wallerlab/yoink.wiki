@@ -10,3 +10,4 @@ Adaptive QM/MM methods in the literature:
 ![On surface](https://cloud.githubusercontent.com/assets/13583117/16507527/f63660f8-3f5c-11e6-9fb7-1730e69c2ba2.jpg)
 
 Developments are bringing us significantly closer towards Adaptive QM/MM based molecular dynamics simulations using interaction based partitioning.
+
