@@ -41,6 +41,10 @@ buffer = sortedMolecules.subList(qmNumber, bufferNumber);
 
 
 #Density
+We have developed an efficient density-based adaptive QM/MM partitioning methods for complex chemical systems. We have implemented the recently developed density overlap region identifier. We also implemented an efficent Voronoi partitioning method. An adaptive search region lowers the computational time by reducing the size of the system included for DORI interaction analysis, which effectively enables biomacromolecules to be studied in the future.
 
 ![c](https://cloud.githubusercontent.com/assets/13583117/16537867/881186c4-4043-11e6-935b-c8c1af1a6303.png)
 ** Density **
+
+
+These developments are bringing us significantly closer to reaching the goal of Adaptive QM/MM based molecular dynamics simulations using interaction based partitioning. Density based partitioning is now comparable in computational expense to the simple distance criteria, but enables a partitioning to take place using a much richer model of molecular interactions.
