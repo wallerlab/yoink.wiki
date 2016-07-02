@@ -1,0 +1,1 @@
+![pub_figure3_dori](https://cloud.githubusercontent.com/assets/13583117/16537881/d66eeb90-4043-11e6-9722-93b2654be61d.png)
