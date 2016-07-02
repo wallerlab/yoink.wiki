@@ -68,9 +68,9 @@ Circular dichroism (CD) is an excellent technique to determine the secondary str
 
 
 
-The conformational flexibility of molecular systems for a variety of combination bands such as C-H bond stretching overtones, C-C stretching, C=C stretching will .  It has been recently reported that the solution-phase VCD calculations were in better agreement with experimental VCD observations than gas-phase VCD calculations.  VCD calculations within a polarizable continuum model (PCM) can also be investigated to understand conformational effects in CCl4 solution. 
+The conformational flexibility of molecular systems for a variety of combination bands such as C-H bond stretching overtones, C-C stretching, C=C stretching will .  It has been recently reported that the solution-phase VCD calculations were in better agreement with experimental VCD observations than gas-phase VCD calculations.  VCD calculations within a polarizable continuum model (PCM) can also be investigated to understand conformational effects in CCl4 solution. **8**
 
-Replacement of organic solvent such as n-hexane by terpenes are considered most feasible alternative for oil extraction. Terpenes are environmentally as green solvents, which can be used for extraction of oil from microalgae.  Recently computational study has been reported on (1S)-(—)-β-pinene and compared with the experimental results. **10** ,**11** , **12**
+Replacement of organic solvent such as n-hexane by terpenes are considered most feasible alternative for oil extraction. Terpenes are environmentally as green solvents, which can be used for extraction of oil from microalgae.**9**  Recently computational study has been reported on (1S)-(—)-β-pinene and compared with the experimental results. **10** ,**11** , **12**
 
 
 Computational details
