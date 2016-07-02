@@ -10,9 +10,9 @@ Applications  |
 Code deployment | 						
 
 
-Ideas for the future:
+# Ideas for the future
 
-Atomistic/Coarse grained
+## Atomistic/Coarse grained
 The challenges faced by researchers investigating QM/MM methods tend to be familiar to the atomistic/coarse-grained community. It therefore comes as no surprise that there is a healthy exchange of ideas between the communities. 
 
 
