@@ -1,6 +1,7 @@
 # Applications 
 
 Adaptive QM/MM methods in the literature: 
+|Area       | Description |
 |-----------|----------------|
 | Bio-macromolecules | This has been the cornerstone of traditional QM/MM methods. |
 | Reaction pathways | As bonds are being formed and broken, when the chemistry is occurring, we need to update our QM/MM model. |
