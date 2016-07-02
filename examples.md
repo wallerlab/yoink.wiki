@@ -39,6 +39,9 @@ Set of examples for Yoink
    
  ` java -jar Yoink-{version}.jar`
 
+Yoink was developed using explicitly solvated models (e.g. solvated glycine).The ability to model explicitly solvated models offers many advantages prior to, or in conjunction with full QM modelling in the gas phase. The complementarity of these two methods enables an efficient strategy to decompose the structural and functional consequences of the solvent, in a sensible time frame competitive with experimentalists.
+
+We are now extending Yoink to study extremely large biomolecules such as DNA or (metallo)-proteins.  Preliminary studies are extremely promising, and such a method is indeed needed.
 
 ![adaptive_film](https://cloud.githubusercontent.com/assets/13583117/16509963/93121978-3f74-11e6-8fde-66536b8d5e0b.png)
 ![graphical_material_figure_11](https://cloud.githubusercontent.com/assets/13583117/16537842/3a898d62-4042-11e6-86fa-b6e706ba844b.jpg)
