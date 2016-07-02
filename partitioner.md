@@ -31,5 +31,3 @@ qmAdaptive = sortedMolecules.subList(0, qmNumber);
 buffer = sortedMolecules.subList(qmNumber, bufferNumber);
 ```
 
-
-![adaptive_film](https://cloud.githubusercontent.com/assets/13583117/16509963/93121978-3f74-11e6-8fde-66536b8d5e0b.png)
