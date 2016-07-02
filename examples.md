@@ -41,7 +41,7 @@ Set of examples for Yoink
 
 Yoink was developed using explicitly solvated models (e.g. solvated glycine).The ability to model explicitly solvated models offers many advantages prior to, or in conjunction with full QM modelling in the gas phase. The complementarity of these two methods enables an efficient strategy to decompose the structural and functional consequences of the solvent, in a sensible time frame competitive with experimentalists.
 
-![graphical_material_figure_11](https://cloud.githubusercontent.com/assets/13583117/16537842/3a898d62-4042-11e6-86fa-b6e706ba844b.jpg)
+![Glycine in Water](https://cloud.githubusercontent.com/assets/13583117/16537842/3a898d62-4042-11e6-86fa-b6e706ba844b.jpg)![Cyclic tri-peptide dimer in water](https://cloud.githubusercontent.com/assets/13583117/16538060/9f80634c-4049-11e6-994d-f0d2d645f0c3.png)
 
 
 We are now extending Yoink to study extremely large biomolecules such as DNA or (metallo)-proteins.  Preliminary studies are extremely promising, and such a method is indeed needed.
