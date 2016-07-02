@@ -56,8 +56,6 @@ It's just that simple.
 
 # Example 
  
-An example on using Yoink is
-
 VCD of terpene in carbon tetrachloride 
 
 Synoposis
