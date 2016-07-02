@@ -31,9 +31,9 @@ One idea is to partition the solvent phase into two regions treated by either MM
 
 ![2](https://cloud.githubusercontent.com/assets/13583117/16538801/8d2fbe3c-4061-11e6-9587-e9c051aa09de.png)
  
-	A density-based partitioning is then carried out on the sites interacting with the MM Core is defined as the MM/CG Adaptive region. The interaction sites not included in either MM Core or MM/CG Adaptive region are assigned to the region represented by CG model.
+A density-based partitioning is then carried out on the sites interacting with the MM Core is defined as the MM/CG Adaptive region. The interaction sites not included in either MM Core or MM/CG Adaptive region are assigned to the region represented by CG model.
 
-	Conversion of the interaction sites belonging to MM Core and those in the MM/CG Adaptive region shown by DORI analysis to interact with MM Core into molecules. Reverse mapping schemes are used for this step.  The protobeads are replaced by water molecules with oxygen of the water sitting exactly where the oxygen of protobead is seated 
+Conversion of the interaction sites belonging to MM Core and those in the MM/CG Adaptive region shown by DORI analysis to interact with MM Core into molecules. Reverse mapping schemes are used for this step.  The protobeads are replaced by water molecules with oxygen of the water sitting exactly where the oxygen of protobead is seated 
 
 
 If this is achieved, a three-layered approach can be implemented.
