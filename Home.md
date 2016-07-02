@@ -21,4 +21,4 @@
 |[JavaDocs](https://github.com/wallerlab/yoink/wiki/javadocs) | A description on how to use the javadocs in yoink |
 |[Benchmark](https://github.com/wallerlab/yoink/wiki/benchmark) | An overview on how to carry out benchmarks using yoink |
 |[Deploy](https://github.com/wallerlab/yoink/wiki/deploy) | An explanation on how to deploy yoink |
-
+|[Road map](https://github.com/wallerlab/yoink/wiki/map) | An overview of upcoming features |
