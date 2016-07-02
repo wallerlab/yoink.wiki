@@ -41,4 +41,4 @@ Set of examples for Yoink
 
 
 ![adaptive_film](https://cloud.githubusercontent.com/assets/13583117/16509963/93121978-3f74-11e6-8fde-66536b8d5e0b.png)
-
+![graphical_material_figure_11](https://cloud.githubusercontent.com/assets/13583117/16537842/3a898d62-4042-11e6-86fa-b6e706ba844b.jpg)
