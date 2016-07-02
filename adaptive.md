@@ -14,9 +14,6 @@ We have been developing alternative partitioning schemes for adaptive QM/MM. We 
 The non-covalent interaction (NCI) index was originally introduced by Johnson and co-workers,  for studying hydrogen bonding, dispersion, and steric clashes in quantum chemically derived electron densities. We have now re-cast the NCI index to be our first density based partitioning criteria for adaptive QM/MM investigations of chemical systems. 
 
 
-## This is our overall approach
-![waller_yoink_github 012](https://cloud.githubusercontent.com/assets/13583117/16301473/28c58ef8-3978-11e6-9c34-d8e05720ef71.jpeg)
 
-![2nd_image_partitioning](https://cloud.githubusercontent.com/assets/13583117/16537836/0f4a5672-4042-11e6-9824-c14c7d19d587.png)
 ![dna_adaptiveqmmm](https://cloud.githubusercontent.com/assets/13583117/16537838/1984f05c-4042-11e6-99f7-79dc8193adcd.jpeg)
 
