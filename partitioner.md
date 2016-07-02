@@ -34,8 +34,12 @@ buffer = sortedMolecules.subList(qmNumber, bufferNumber);
 ```
 
 ![a](https://cloud.githubusercontent.com/assets/13583117/16537862/8775a5f6-4043-11e6-96a8-63f90599f54c.png)
+**Distance**
 ![b](https://cloud.githubusercontent.com/assets/13583117/16537864/880e63a4-4043-11e6-9384-1382d0a6db18.png)
+**Number**
+
 ![c](https://cloud.githubusercontent.com/assets/13583117/16537867/881186c4-4043-11e6-935b-c8c1af1a6303.png)
+Density
 ![dba_fig](https://cloud.githubusercontent.com/assets/13583117/16537866/88102950-4043-11e6-9afa-274c92883759.png)
 ![dba 001](https://cloud.githubusercontent.com/assets/13583117/16537863/880e0e54-4043-11e6-97a8-09047afee514.jpg)
 ![dba](https://cloud.githubusercontent.com/assets/13583117/16537865/880ef1e8-4043-11e6-8258-869135a3f896.png)
