@@ -76,9 +76,9 @@ Replacement of organic solvent such as n-hexane by terpenes are considered most 
 Computational details
 The focus of this tutorial is on the C-C stretch (1000-1350 cm-1), C=C stretch(1600-1700 cm-1), C-H bend (1400-1500 cm-1), and C-H stretching (2850-3000 cm-1) vibrational modes. 
  
-Figure 1 Reprinted from Reference 10, VCD and absorption spectra of (1S)-(—)-β-pinene.
+Please see figure of VCD and absorption spectra of (1S)-(—)-β-pinene in reference **10**.
  
-Figure 2 VCD and IR spectra of Pinene in CCl4, Reprinted from reference 12.
+Please see of VCD and IR spectra of Pinene in CCl4 in reference 12.
 
 C-H stretch
 Experimental VCD shows the C-H stretch in the range of 2850-3000 cm-1. This stretching mode is a strong mode observed experimentally. This is also validated by calculations as peak amplitudes are larger compared other modes.
