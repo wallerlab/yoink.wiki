@@ -25,3 +25,8 @@ jmh {
 ```
 
 The benchmarks can be used to select the most performant way to complete a task.
+
+![pub_figure6_dori](https://cloud.githubusercontent.com/assets/13583117/16537878/d62c451a-4043-11e6-8518-70e3fefe875d.png)
+![pub_figure5_dori](https://cloud.githubusercontent.com/assets/13583117/16537879/d62dabd0-4043-11e6-8cfa-e1eafcea615e.png)
+![pub_figure4_dori](https://cloud.githubusercontent.com/assets/13583117/16537880/d66dba0e-4043-11e6-9c56-661402f4b166.png)
+![pub_figure3_dori](https://cloud.githubusercontent.com/assets/13583117/16537881/d66eeb90-4043-11e6-9722-93b2654be61d.png)
