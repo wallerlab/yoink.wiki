@@ -100,15 +100,27 @@ Experimental VCD shows the C-H bend in the range of 1400-1500 cm-1.  The pinene 
 
 
 Reference
+
 1. N. J. Greenfield, Nature protocols, 2007, 1, 2876-3890.
+
 2. F. Gangemi, R. Gangemi, G. Longhi, S. Abbate, Vib. Spectrosc., 2009, 50, 257-267.
+
 3. T. A. Keiderling, P. J. Stephens, Chem. Phys. Lett. 1976, 41(1), 46-48.
+
 4. T. A. Keiderling, Curr. Opin. Chem. Biol., 2002, 6, 682-688.
+
 5. P. Malon, R. Kobrinskaya, T. A. Keiderling, Biopolymers, 1988, 27, 733-746.
+
 6. S. C. Yasui, T. A. Keiderling, Mikrochim. Acta, 1988, II, 325-327.
+
 7. P. L. Polavarapu, G. Scalmani, E. K. Hawkins, C. Rizzo, N. Jeirath, I. Ibnusaud, D. Habel, D. S. Nair, S. Haleema, J. Nat. Prod., 2011, 74, 321-328.
+
 8. C. Cappelli, S. Corni, B. Mennucci, R. Cammi, J. Tomasi, J. Phys. Chem. A., 2002, 106, 12331-12339.
+
 9. C. D. Tanzi, M. A. Vian, C. Ginies, M. Elmaataoui, F. Chemat, Molecules, 2012, 17, 8196-8205.
+
 10. C. Guo, R. D. Shah, J. Mills, R. K. Dukor, X. Cao, T. B. Freedman, L. A. Nafie, Vib. Spectrosc., 2006, 42, 254-272.
+
 11. C. Guo, R. D. Shah, J. Mills, R. K. Dukor, X. Cao, T. B. Freedman, L. A. Nafie, Vib. Spectrosc., 2006, 42, 254-272.
+
 12. J. H. Choi, M. Cho, J. Chem. Theory. Comput., 2011, 7, 4097-4103
