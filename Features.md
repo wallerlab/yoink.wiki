@@ -1,3 +1,4 @@
+Yoink is for adaptive multi-scale modelling to explore the structure and function of complex molecular systems.
 
 ### 	Partitioning methods
 Methods to separate an entire molecular system in to distinct regions. 
