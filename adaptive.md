@@ -20,4 +20,3 @@ The non-covalent interaction (NCI) index was originally introduced by Johnson an
 ![2nd_image_partitioning](https://cloud.githubusercontent.com/assets/13583117/16537836/0f4a5672-4042-11e6-9824-c14c7d19d587.png)
 ![dna_adaptiveqmmm](https://cloud.githubusercontent.com/assets/13583117/16537838/1984f05c-4042-11e6-99f7-79dc8193adcd.jpeg)
 
-![graphical_material_figure_11](https://cloud.githubusercontent.com/assets/13583117/16537842/3a898d62-4042-11e6-86fa-b6e706ba844b.jpg)
