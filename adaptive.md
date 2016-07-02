@@ -19,6 +19,9 @@ The non-covalent interaction (NCI) index was originally introduced by Johnson an
 
 
 
+Move this to README:
+When investigating an explicitly solvated system using quantum mechanical(QM)/ molecular mechanical(MM) molecular dynamics (MD) simulations, QM molecules can diffuse out into the MM region, this enables a concurrent movement of MM molecules in to fill this void. The traditional rigid partitioning of the QM and MM regions means that the expensive QM calculation is then performed on a very diffuse system, and the less well-described (e.g. non-polarizable) MM molecule are in the area of interest. This obviously presents a less than ideal situation. Not surprisingly, recent developments have addressed this issue by investigating adaptive schemes (i.e. non-rigid partitioning of molecules into either region).  
 
+The addition of the adaptive component (molecules can switch layers) requires thoughtful solutions to effectively partition ‘on-the-fly’ and an energy conserving description of the system for when such molecular switch regions. Different strategies (Link) of partitioning with adaptive descriptions are implemented in YOINK.  The use of ‘healing regions’ where molecules are gradually converted from one layer to another are also implemented(Link). 
 
 
