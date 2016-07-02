@@ -8,4 +8,3 @@ Produce code  	 |
 Code debugging | 							
 Applications  |						
 Code deployment | 						
-Dissertation preparation | 						
