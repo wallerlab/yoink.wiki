@@ -1,0 +1,11 @@
+#QM/MM
+
+QM/MM methods have emerged as the method of choice for studying reaction mechanisms in large biomolecular systems.  This has come about as a combination of both accuracy and efficiency. Understanding enzymes, which are highly efficient biocatalysts, is a major research focus around the world. Accurate protein modelling is largely reliant upon a solid experimental foundation i.e. X-ray protein crystallography or elegant NMR experiments. When investigating biological systems the problems associated with the large degree of conformational flexibility can become an important issue. Approaches that investigate the dynamical nature of complex molecular systems such as Molecular Dynamics and Monte Carlo approaches are available to the modelling community in a number of different guises, such methods try and sample the configuration space of the protein adequately. The shear size of bio-molecules requires a number of approximations to be employed in order to realize results within a sensible time frame. 
+
+## Boundary
+Advances in QM methods serves to increase the accuracy and size of problems that may be successfully investigated. However, a thorough validation of QM methods with force fields is needed to ensure they are balanced. Clearly the behaviour and accuracy of specific methods within a given region are well studied and understood. The boundary region inaccurate artefacts may be unwillingly introduced. Therefore, the specific combinations of QM and MM methods which give accurate interaction energies and geometries for newly developed QM methods needs special consideration including thorough benchmarking studies of the boundary region.
+
+
+## Resources
+
+The significant amount of human and computer resources required for accurate QM/MM modelling is often prohibitive. The ‘set-up’ phase of studying complex molecular systems with a QM/MM treatment includes, solvation, protonation, relaxation, and equilibration. All of these steps require careful monitoring by well-trained research staff, and significant computer resources. 
