@@ -63,20 +63,14 @@ The vibrational circular dichroism (VCD) of (1S)-(—)-β-pinene in explicit sol
 
 Background
 
-Circular dichroism (CD) is an excellent technique to determine the secondary structure of proteins. The measured CD strongly depends on the molecular conformation. It can be a function of temperature, concentration and chemical environment such as solvents. To obtain meaningful insights one has to consider these factors. CD has been used to estimate secondary structure and folding and binding properties of proteins.**1**  Vibrational circular dichroism (VCD) is the extension of electronic circular dichroism (ECD) from the UV-visible region to the mid-infrared (mid-IR) and near-infrared (near-IR) regions. VCD detects differences in attenuation of left and right circularly polarized light passing through a sample. It provides three-dimensional structural information. VCD spectra can also be simulated using ab-initio calculations, which allows the identification of absolute configurations of small molecules in solution from VCD spectra.  VCD can easily distinguish between enantiomers of chiral molecules and provides detailed information about their conformations. Keiderling and Stephens made the very first observations of near-IR-VCD spectra for camphor in CCl4.  It has been since used to study the structural properties of small organic molecules and now days can be used for polypeptides, proteins, etc. , , 
+Circular dichroism (CD) is an excellent technique to determine the secondary structure of proteins. The measured CD strongly depends on the molecular conformation. It can be a function of temperature, concentration and chemical environment such as solvents. To obtain meaningful insights one has to consider these factors. CD has been used to estimate secondary structure and folding and binding properties of proteins.**1**  Vibrational circular dichroism (VCD) is the extension of electronic circular dichroism (ECD) from the UV-visible region to the mid-infrared (mid-IR) and near-infrared (near-IR) regions. VCD detects differences in attenuation of left and right circularly polarized light passing through a sample. It provides three-dimensional structural information. VCD spectra can also be simulated using ab-initio calculations, which allows the identification of absolute configurations of small molecules in solution from VCD spectra.**2**  VCD can easily distinguish between enantiomers of chiral molecules and provides detailed information about their conformations. Keiderling and Stephens made the very first observations of near-IR-VCD spectra for camphor in CCl4.**3**  It has been since used to study the structural properties of small organic molecules and now days can be used for polypeptides, proteins, etc. **4**,**5** ,**6** 
 
 
 
 
-1.	Analysis by VCD 
-Investigation of conformational flexible molecular systems for a variety of combination bands such as C-H bond stretching overtones, C-C stretching, C=C stretching using traditional ab-initio calculations are needed to be extended to hybrid approaches. 
+The conformational flexibility of molecular systems for a variety of combination bands such as C-H bond stretching overtones, C-C stretching, C=C stretching will .  It has been recently reported that the solution-phase VCD calculations were in better agreement with experimental VCD observations than gas-phase VCD calculations.  VCD calculations within a polarizable continuum model (PCM) can also be investigated to understand conformational effects in CCl4 solution. 
 
-2.	Need of solvent
-It has been recently reported that the solution-phase VCD calculations were in better agreement with experimental VCD observations than gas-phase VCD calculations.  
-VCD calculations within the polarizable continuum model (PCM) are also investigated to understand conformational effects in CCl4 solution. 
-
-3.	Why terpene
-Replacement of organic solvent such as n-hexane by terpenes are considered most feasible alternative for oil extraction. Terpenes are environmentally as green solvents, which can be used for extraction of oil from microalgae.  Recently computational study has been reported on (1S)-(—)-β-pinene and compared with the experimental results.  , , 
+Replacement of organic solvent such as n-hexane by terpenes are considered most feasible alternative for oil extraction. Terpenes are environmentally as green solvents, which can be used for extraction of oil from microalgae.  Recently computational study has been reported on (1S)-(—)-β-pinene and compared with the experimental results. **10** ,**11** , **12**
 
 
 Computational details
